@@ -1,12 +1,12 @@
-<h1 align="center">Your Full Name</h1>
+<h1 align="center">Ramsala Harini</h1>
 
-<h3 align="center">Your Degree/Field (Specialization) | Your Role/Title</h3>
+<h3 align="center">CSE (AI & DS) | DS Engineer</h3>
 
 <p align="center">
-  📍 Your City, Country &nbsp;|&nbsp;
-  📧 <a href="mailto:youremail@example.com">Email Me</a> &nbsp;|&nbsp;
-  🔗 <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> &nbsp;|&nbsp;
-  🐙 <a href="https://github.com/yourusername">GitHub</a>
+  📍 Rajahmundry, India &nbsp;|&nbsp;
+  📧 <a href="mailto:harinirvsd@gmail.com">Harinirvsd@gmail.com</a> &nbsp;|&nbsp;
+  🔗 <a href="www.linkedin.com/in/rvsd-harini-06605438a">LinkedIn</a> &nbsp;|&nbsp;
+  🐙 <a href="https://github.com/HariniRamsala">GitHub</a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## 🎓 Education
 
-**Your University Name** — *B.Tech in Computer Science and Engineering (Your Specialization)*
+**GLA University** — *B.Tech in Computer Science and Engineering (Artificial Intelligence and Data Science)*
 
 ---
 
@@ -73,6 +73,6 @@
 ## 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/rvsd-harini-06605438a"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:harinirvsd@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
